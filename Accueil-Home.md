@@ -30,4 +30,4 @@ AtmosphereVanillaFetcher is a small program to download a pack of the latest Atm
 
 # 🤔 How to use this program?
 
-Follow theses instructions: https://github.com/Lunyyx/AtmosphereVanillaFetcher/wiki/Use-this-program-(EN)
+Follow theses instructions: https://github.com/Lunyyx/AtmosphereVanillaFetcher/wiki/Use-the-program-(EN)
