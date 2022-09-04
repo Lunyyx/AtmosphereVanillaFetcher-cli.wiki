@@ -13,7 +13,7 @@ AtmosphereVanillaFetcher est un petit programme permettant de télécharger un p
 
 # 🤔 Comment utiliser ce programme ?
 
-Suivez ces instructions: https://github.com/Lunyyx/AtmosphereVanillaFetcher-cli/wiki/Utiliser-le-programme-(FR)#-comment-utiliser-ce-programme-
+Suivez ces instructions: https://github.com/Lunyyx/AtmosphereVanillaFetcher-cli/wiki/Utiliser-le-programme-(FR)
 
 ---------------------------
 
