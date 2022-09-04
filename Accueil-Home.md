@@ -13,13 +13,7 @@ AtmosphereVanillaFetcher est un petit programme permettant de télécharger un p
 
 # 🤔 Comment utiliser ce programme ?
 
-~Suivez ces instructions: https://github.com/Lunyyx/AtmosphereVanillaFetcher/wiki/Utiliser-le-programme-(FR)~
-
-- Lancer un `Terminal Windows` ou `Bash` selon votre système d'exploitation
-- Télécharger le contenue du github ou utilisé commande `git clone https://github.com/Lunyyx/AtmosphereVanillaFetcher-cli.git`
-- A l'aide de Node JS faite `npm -i install`
-- Lancer AtmosphereVanillaFetcher-cli en faisant la commande `node index.js`
-- AtmosphereVanillaFetcher-cli va vous demandé une clé API de github, vous pouvez la créer avec votre comptes github, si vous ne savez pas comment faire vous avez ce [tutoriel](https://www.lemagit.fr/conseil/GitHub-comment-generer-un-jeton-dacces-personnel)
+Suivez ces instructions: https://github.com/Lunyyx/AtmosphereVanillaFetcher-cli/wiki/Utiliser-le-programme-(FR)#-comment-utiliser-ce-programme-
 
 ---------------------------
 
